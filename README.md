@@ -21,3 +21,6 @@ I enjoy building modern web experiences and exploring software development, AI, 
 - 🌐 Interested in building practical software projects
 - 📚 Always learning and improving my skills
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Maryam+YP!;Frontend+Developer;Computer+Engineering+Student;Always+Learning+New+Things!" />
+</p>
